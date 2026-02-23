@@ -1,0 +1,42 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 23 Feb 2026 15:21:02 at https://jizhang88.wixstudio.com/hanshangus +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://jizhang88.wixstudio.com/hanshangus -O1 "C:\My Web Sites\HanShang WIX Dev 20260223" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:22:47	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/ (from https://jizhang88.wixstudio.com/hanshangus)
+15:22:47	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/t (from https://jizhang88.wixstudio.com/hanshangus)
+15:22:47	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/e (from https://jizhang88.wixstudio.com/hanshangus)
+15:26:47	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/new-in (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/window.location.href (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/api/ (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/envelope/ (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/sitemap.xml (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/feed.xml (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/decodeURIComponent(e (from https://jizhang88.wixstudio.com/hanshangus)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/t (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:27:02	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/e (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:27:35	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/window.location.href (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:27:35	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/robots.txt (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:27:35	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/sitemap.xml (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:27:35	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/feed.xml (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:27:35	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/category/decodeURIComponent(e (from https://jizhang88.wixstudio.com/hanshangus/category/mobile)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/t (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/e (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/window.location.href (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/robots.txt (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/sitemap.xml (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/feed.xml (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/decodeURIComponent(e (from https://jizhang88.wixstudio.com/hanshangus/product-page/round-mini-portable-bluetooth-speaker)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/t (from https://jizhang88.wixstudio.com/hanshangus/terms-and-conditions)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/e (from https://jizhang88.wixstudio.com/hanshangus/terms-and-conditions)
+15:29:24	Error: 	"Bad Request" (400) at link https://jizhang88.wixstudio.com/hanshangus/window.location.href (from https://jizhang88.wixstudio.com/hanshangus/terms-and-conditions)
+15:29:24	Error: 	"Bad Request" (400) at link https://jizhang88.wixstudio.com/hanshangus/robots.txt (from https://jizhang88.wixstudio.com/hanshangus/terms-and-conditions)
+15:29:24	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/feed.xml (from https://jizhang88.wixstudio.com/hanshangus/terms-and-conditions)
+15:29:24	Error: 	"Bad Request" (400) at link https://jizhang88.wixstudio.com/hanshangus/decodeURIComponent(e (from https://jizhang88.wixstudio.com/hanshangus/terms-and-conditions)
+15:29:29	Error: 	"Not Found" (404) at link https://jizhang88.wixstudio.com/hanshangus/product-page/fallback-7aa38125d22248bfb7b2c107089d999e.svg (from https://jizhang88.wixstudio.com/hanshangus/product-page/jp-gaming-laptop-15-6-laptop-256gb)
+
+HTTrack Website Copier/3.49-2 mirror complete in 8 minutes 29 seconds : 372 links scanned, 340 files written (233223981 bytes overall) [56566070 bytes received at 111131 bytes/sec], 233396392 bytes transferred using HTTP compression in 146 files, ratio 16%, 2.3 requests per connection
+(31 errors, 0 warnings, 0 messages)
